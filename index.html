@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Love Protocol</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="bg-music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="type-sound">
+<source src="typing.mp3" type="audio/mpeg">
+</audio>
+
+<div id="space"></div>
+<!-- <div id="stars"></div> -->
+
+<div id="boot-screen">
+<pre id="boot-text"></pre>
+</div>
+
+<div id="main-interface" class="hidden">
+
+<h1 class="title">LOVE INTERFACE</h1>
+
+<div class="panel">Memory Database</div>
+<div class="panel">Message Terminal</div>
+<div class="panel">Heart Status</div>
+<div class="panel" id="secret">Secret File</div>
+
+</div>
+
+<div id="terminal-window" class="hidden">
+
+<div class="terminal-box">
+
+<div class="terminal-header">
+MESSAGE TERMINAL
+</div>
+
+<pre id="terminal-text"></pre>
+
+<button id="close-terminal">Close</button>
+
+</div>
+
+</div>
+
+<div id="radar-window" class="hidden">
+
+<div class="radar-box">
+
+<h2>HEART SCANNER</h2>
+
+<div class="radar">
+
+<div class="radar-circle"></div>
+<div class="radar-beam"></div>
+
+</div>
+
+<p class="radar-text">Signal detected ❤️</p>
+<p class="radar-text">Status: Completely Yours</p>
+
+<button id="close-radar">Close</button>
+
+</div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+<div id="memory-window" class="hidden">
+
+<div class="memory-box">
+
+<h2>MEMORY DATABASE</h2>
+
+<pre id="memory-text"></pre>
+
+<button id="close-memory">Close</button>
+
+</div>
+
+</div>
+
+<div id="secret-universe" class="hidden">
+
+<div class="universe-box">
+
+<h1 class="universe-title">UNIVERSE UNLOCKED</h1>
+
+<div class="heart"></div>
+
+<p class="universe-message">
+You are my entire universe.
+Across lifetimes, across galaxies,
+my soul will always find yours.
+</p>
+
+<button id="close-universe">Return</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
